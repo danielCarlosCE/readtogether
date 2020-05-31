@@ -1,0 +1,10 @@
+# .slather.yml
+
+xcodeproj: ../../ReadTogether.xcodeproj
+scheme: ReadTogether
+ignore:
+  - "../Core/*"
+  - "../Main/*"
+  - "../Security/*"
+  - "../Server\ Client/*"
+
