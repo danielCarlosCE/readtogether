@@ -1,11 +1,11 @@
 //
-//  Adapter.swift
+//  Persistence.swift
 //  
 //
 //  Created by Daniel Carlos Souza Carvalho on 6/1/20.
 //
 
-public struct Adapter {
+public struct Persistence {
     public static var userRepository: UserRepositoryProtocol {
         return UserRepository()
     }

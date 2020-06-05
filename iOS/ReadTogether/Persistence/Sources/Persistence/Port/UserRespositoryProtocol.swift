@@ -9,6 +9,6 @@
 import Domain
 
 public protocol UserRepositoryProtocol {
-    func persist(authenticatedUser: AuthenticatedUser, completion: @escaping (Result<Void, PersistanceError>) -> Void)
-    func fetch(completion: @escaping (Result<AuthenticatedUser, PersistanceError>) -> Void)
+    func persist(authenticatedUser: AuthenticatedUser, completion: @escaping (Result<Void, PersistenceError>) -> Void)
+    func fetch(completion: @escaping (Result<AuthenticatedUser, PersistenceError>) -> Void)
 }

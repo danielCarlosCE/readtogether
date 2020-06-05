@@ -8,11 +8,12 @@
 
 public class Core {
     public static let shared = Core()
+    public let useCases: UseCases
 
-    lazy public var useCases = { UseCases(environment: environment) }()
+    private let environment: Environment
 
-    private let environment = Environment()
-
-    private init() { }
-
+    internal init(environment: Environment = Environment()) {
+        self.environment = environment
+        self.useCases = UseCases(environment: environment)
+    }
 }

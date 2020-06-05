@@ -1,11 +1,11 @@
 //
-//  Adapter.swift
+//  ServerClient.swift
 //  
 //
 //  Created by Daniel Carlos Souza Carvalho on 6/1/20.
 //
 
-public struct Adapter {
+public struct ServerClient {
     public static var bookServerClient: BookServerClientProtocol {
         return BookServerClient()
     }

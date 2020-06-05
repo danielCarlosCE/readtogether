@@ -14,6 +14,7 @@ let package = Package(
     dependencies: [
         // Dependencies declare other packages that this package depends on.
         // .package(url: /* package url */, from: "1.0.0"),
+        .package(path: "../Domain"),
         .package(path: "../Persistence"),
         .package(path: "../ServerClient"),
         .package(path: "../Security")
@@ -24,6 +25,7 @@ let package = Package(
         .target(
             name: "Core",
             dependencies: [
+                "Domain",
                 "Persistence",
                 "ServerClient",
                 "Security"

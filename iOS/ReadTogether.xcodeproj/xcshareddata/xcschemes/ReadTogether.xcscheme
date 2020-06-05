@@ -45,10 +45,10 @@
             testExecutionOrdering = "random">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "39A842082483F42A00898E49"
-               BuildableName = "CoreTests.xctest"
+               BlueprintIdentifier = "CoreTests"
+               BuildableName = "CoreTests"
                BlueprintName = "CoreTests"
-               ReferencedContainer = "container:ReadTogether.xcodeproj">
+               ReferencedContainer = "container:ReadTogether/Core">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -57,10 +57,22 @@
             testExecutionOrdering = "random">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "39A842182483F77800898E49"
-               BuildableName = "PersistenceTests.xctest"
+               BlueprintIdentifier = "DomainTests"
+               BuildableName = "DomainTests"
+               BlueprintName = "DomainTests"
+               ReferencedContainer = "container:ReadTogether/Domain">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES"
+            testExecutionOrdering = "random">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "PersistenceTests"
+               BuildableName = "PersistenceTests"
                BlueprintName = "PersistenceTests"
-               ReferencedContainer = "container:ReadTogether.xcodeproj">
+               ReferencedContainer = "container:ReadTogether/Persistence">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -69,10 +81,22 @@
             testExecutionOrdering = "random">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "39A842262483F7F800898E49"
-               BuildableName = "ServerClientTests.xctest"
+               BlueprintIdentifier = "SecurityTests"
+               BuildableName = "SecurityTests"
+               BlueprintName = "SecurityTests"
+               ReferencedContainer = "container:ReadTogether/Security">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES"
+            testExecutionOrdering = "random">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "ServerClientTests"
+               BuildableName = "ServerClientTests"
                BlueprintName = "ServerClientTests"
-               ReferencedContainer = "container:ReadTogether.xcodeproj">
+               ReferencedContainer = "container:ReadTogether/ServerClient">
             </BuildableReference>
          </TestableReference>
       </Testables>

@@ -13,7 +13,7 @@ public struct CurrentUserUseCase {
     let userRepository: UserRepositoryProtocol
     let encryptedStore: EncryptedStore
 
-    public func currentUser(completion: @escaping (Result<AuthenticatedUser?, PersistanceError>) -> Void) {
+    public func currentUser(completion: @escaping (Result<AuthenticatedUser?, PersistenceError>) -> Void) {
         userRepository.fetch { (result) in
             switch result {
             case .success(let user):

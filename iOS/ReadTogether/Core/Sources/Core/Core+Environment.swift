@@ -12,10 +12,10 @@ import Security
 
 extension Core {
     struct Environment {
-        var encryptedStore = Security.Adapter.encrypedStore
-        var userRepository = Persistence.Adapter.userRepository
-        var readRepository = Persistence.Adapter.readRepository
-        var readServerClient = ServerClient.Adapter.readServerClient
-        var bookServerClient = ServerClient.Adapter.bookServerClient
+        var encryptedStore = Security.encrypedStore
+        var userRepository = Persistence.userRepository
+        var readRepository = Persistence.readRepository
+        var readServerClient = ServerClient.readServerClient
+        var bookServerClient = ServerClient.bookServerClient
     }
 }
