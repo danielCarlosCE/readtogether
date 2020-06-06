@@ -12,6 +12,11 @@ extension Core {
     public struct UseCases {
         let environment: Environment
 
+        public func currentUserUseCase() -> CurrentUserUseCase {
+            CurrentUserUseCase(userRepository: environment.userRepository,
+                               encryptedStore: environment.encryptedStore)
+        }
+
         public func listMyCurrentReadsUseCase(currentUser: AuthenticatedUser) -> ListMyCurrentReadsUseCase {
             ListMyCurrentReadsUseCase(currentUser: currentUser,
                                       encryptedStore: environment.encryptedStore,
@@ -23,11 +28,6 @@ extension Core {
             SearchBooksUseCase(currentUser: currentUser,
                                encryptedStore: environment.encryptedStore,
                                bookServerClient: environment.bookServerClient)
-        }
-
-        public func currentUserUseCase() -> CurrentUserUseCase {
-            CurrentUserUseCase(userRepository: environment.userRepository,
-                               encryptedStore: environment.encryptedStore)
         }
     }
 }

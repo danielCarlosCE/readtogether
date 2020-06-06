@@ -11,7 +11,7 @@ import Domain
 struct UserRepository: UserRepositoryProtocol {
     func persist(authenticatedUser: AuthenticatedUser, completion: @escaping (Result<Void, PersistenceError>) -> Void) {}
 
-    func fetch(completion: @escaping (Result<AuthenticatedUser, PersistenceError>) -> Void) {
+    func fetch(completion: @escaping (Result<AuthenticatedUser?, PersistenceError>) -> Void) {
         completion(.success(AuthenticatedUser()))
     }
 }

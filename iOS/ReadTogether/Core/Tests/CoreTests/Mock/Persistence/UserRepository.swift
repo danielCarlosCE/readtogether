@@ -9,7 +9,7 @@ import Persistence
 import Domain
 
 class MockUserRepository: UserRepositoryProtocol {
-    var fetchResult: Result<AuthenticatedUser, PersistenceError>?
+    var fetchResult: Result<AuthenticatedUser?, PersistenceError>?
     var persistResult: Result<Void, PersistenceError>?
 
     func persist(authenticatedUser: AuthenticatedUser, completion: @escaping (Result<Void, PersistenceError>) -> Void) {
@@ -17,7 +17,7 @@ class MockUserRepository: UserRepositoryProtocol {
         completion(result)
     }
 
-    func fetch(completion: @escaping (Result<AuthenticatedUser, PersistenceError>) -> Void) {
+    func fetch(completion: @escaping (Result<AuthenticatedUser?, PersistenceError>) -> Void) {
         guard let result = fetchResult else { return }
         completion(result)
     }

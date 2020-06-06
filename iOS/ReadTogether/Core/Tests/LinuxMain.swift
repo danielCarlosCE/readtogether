@@ -3,5 +3,5 @@ import XCTest
 import CoreTests
 
 var tests = [XCTestCaseEntry]()
-tests += CoreTests.allTests()
+tests += CurrentUserTests.allTests()
 XCTMain(tests)
