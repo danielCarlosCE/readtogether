@@ -7,30 +7,38 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		39281C1A248D324B00E22A10 /* TitledHomeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39281C19248D324B00E22A10 /* TitledHomeSection.swift */; };
+		39281C1C248D355300E22A10 /* BooksListHomeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39281C1B248D355300E22A10 /* BooksListHomeSection.swift */; };
+		39281C1E248D362B00E22A10 /* HomeBookCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39281C1D248D362B00E22A10 /* HomeBookCard.swift */; };
 		3986BF432484F915008B8945 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = 3986BF422484F915008B8945 /* Core */; };
 		3986BF452484F933008B8945 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = 3986BF442484F933008B8945 /* Domain */; };
 		39A842142483F51400898E49 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A842132483F51400898E49 /* main.swift */; };
+		39A9054B248D410D003EDACF /* HomeCommentRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A9054A248D410D003EDACF /* HomeCommentRow.swift */; };
+		39A9054D248D4378003EDACF /* CommentsHomeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A9054C248D4378003EDACF /* CommentsHomeSection.swift */; };
 		39D434B2248317A10052EAB5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D434B1248317A10052EAB5 /* AppDelegate.swift */; };
 		39D434B4248317A10052EAB5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D434B3248317A10052EAB5 /* SceneDelegate.swift */; };
-		39D434B7248317A10052EAB5 /* ReadTogether.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 39D434B5248317A10052EAB5 /* ReadTogether.xcdatamodeld */; };
-		39D434B9248317A10052EAB5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D434B8248317A10052EAB5 /* ContentView.swift */; };
+		39D434B9248317A10052EAB5 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D434B8248317A10052EAB5 /* HomeView.swift */; };
 		39D434BB248317A40052EAB5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39D434BA248317A40052EAB5 /* Assets.xcassets */; };
 		39D434BE248317A40052EAB5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 39D434BD248317A40052EAB5 /* Preview Assets.xcassets */; };
 		39D434C1248317A40052EAB5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 39D434BF248317A40052EAB5 /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		39281C19248D324B00E22A10 /* TitledHomeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitledHomeSection.swift; sourceTree = "<group>"; };
+		39281C1B248D355300E22A10 /* BooksListHomeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BooksListHomeSection.swift; sourceTree = "<group>"; };
+		39281C1D248D362B00E22A10 /* HomeBookCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeBookCard.swift; sourceTree = "<group>"; };
 		3986BF3C2484EA15008B8945 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Core; sourceTree = "<group>"; };
 		3986BF3D2484ECD3008B8945 /* Persistence */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Persistence; sourceTree = "<group>"; };
 		3986BF3E2484EF2A008B8945 /* Domain */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Domain; sourceTree = "<group>"; };
 		3986BF3F2484F34F008B8945 /* ServerClient */ = {isa = PBXFileReference; lastKnownFileType = folder; path = ServerClient; sourceTree = "<group>"; };
 		3986BF402484F517008B8945 /* Security */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Security; sourceTree = "<group>"; };
 		39A842132483F51400898E49 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		39A9054A248D410D003EDACF /* HomeCommentRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCommentRow.swift; sourceTree = "<group>"; };
+		39A9054C248D4378003EDACF /* CommentsHomeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsHomeSection.swift; sourceTree = "<group>"; };
 		39D434AE248317A10052EAB5 /* ReadTogether.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReadTogether.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		39D434B1248317A10052EAB5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		39D434B3248317A10052EAB5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		39D434B6248317A10052EAB5 /* ReadTogether.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ReadTogether.xcdatamodel; sourceTree = "<group>"; };
-		39D434B8248317A10052EAB5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		39D434B8248317A10052EAB5 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		39D434BA248317A40052EAB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		39D434BD248317A40052EAB5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		39D434C0248317A40052EAB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -50,11 +58,40 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		39281C1F248D3C7100E22A10 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				39D434B8248317A10052EAB5 /* HomeView.swift */,
+				39281C19248D324B00E22A10 /* TitledHomeSection.swift */,
+				39A9054F248D667B003EDACF /* Books Section */,
+				39A9054E248D666D003EDACF /* Comments Section */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
 		3986BF412484F915008B8945 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		39A9054E248D666D003EDACF /* Comments Section */ = {
+			isa = PBXGroup;
+			children = (
+				39A9054C248D4378003EDACF /* CommentsHomeSection.swift */,
+				39A9054A248D410D003EDACF /* HomeCommentRow.swift */,
+			);
+			path = "Comments Section";
+			sourceTree = "<group>";
+		};
+		39A9054F248D667B003EDACF /* Books Section */ = {
+			isa = PBXGroup;
+			children = (
+				39281C1B248D355300E22A10 /* BooksListHomeSection.swift */,
+				39281C1D248D362B00E22A10 /* HomeBookCard.swift */,
+			);
+			path = "Books Section";
 			sourceTree = "<group>";
 		};
 		39D434A5248317A10052EAB5 = {
@@ -102,11 +139,10 @@
 				39A842132483F51400898E49 /* main.swift */,
 				39D434B1248317A10052EAB5 /* AppDelegate.swift */,
 				39D434B3248317A10052EAB5 /* SceneDelegate.swift */,
-				39D434B8248317A10052EAB5 /* ContentView.swift */,
+				39281C1F248D3C7100E22A10 /* Home */,
 				39D434BA248317A40052EAB5 /* Assets.xcassets */,
 				39D434BF248317A40052EAB5 /* LaunchScreen.storyboard */,
 				39D434C2248317A40052EAB5 /* Info.plist */,
-				39D434B5248317A10052EAB5 /* ReadTogether.xcdatamodeld */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -187,10 +223,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				39D434B2248317A10052EAB5 /* AppDelegate.swift in Sources */,
-				39D434B7248317A10052EAB5 /* ReadTogether.xcdatamodeld in Sources */,
-				39D434B9248317A10052EAB5 /* ContentView.swift in Sources */,
+				39281C1C248D355300E22A10 /* BooksListHomeSection.swift in Sources */,
+				39A9054D248D4378003EDACF /* CommentsHomeSection.swift in Sources */,
+				39281C1A248D324B00E22A10 /* TitledHomeSection.swift in Sources */,
+				39A9054B248D410D003EDACF /* HomeCommentRow.swift in Sources */,
+				39D434B9248317A10052EAB5 /* HomeView.swift in Sources */,
 				39D434B4248317A10052EAB5 /* SceneDelegate.swift in Sources */,
 				39A842142483F51400898E49 /* main.swift in Sources */,
+				39281C1E248D362B00E22A10 /* HomeBookCard.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -393,19 +433,6 @@
 			productName = Domain;
 		};
 /* End XCSwiftPackageProductDependency section */
-
-/* Begin XCVersionGroup section */
-		39D434B5248317A10052EAB5 /* ReadTogether.xcdatamodeld */ = {
-			isa = XCVersionGroup;
-			children = (
-				39D434B6248317A10052EAB5 /* ReadTogether.xcdatamodel */,
-			);
-			currentVersion = 39D434B6248317A10052EAB5 /* ReadTogether.xcdatamodel */;
-			path = ReadTogether.xcdatamodeld;
-			sourceTree = "<group>";
-			versionGroupType = wrapper.xcdatamodel;
-		};
-/* End XCVersionGroup section */
 	};
 	rootObject = 39D434A6248317A10052EAB5 /* Project object */;
 }

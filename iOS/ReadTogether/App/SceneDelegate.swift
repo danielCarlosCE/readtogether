@@ -15,17 +15,30 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
-        // Use this method to optionally configure and attach the UIWindow `window` to the provided UIWindowScene `scene`.
-        // If using a storyboard, the `window` property will automatically be initialized and attached to the scene.
-        // This delegate does not imply the connecting scene or session are new (see `application:configurationForConnectingSceneSession` instead).
-        guard let appDelegate = UIApplication.shared.delegate as? AppDelegate else { return }
 
-        // Get the managed object context from the shared persistent container.
-        let context = appDelegate.persistentContainer.viewContext
+        let contentView = HomeView(
 
-        // Create the SwiftUI view and set the context as the value for the managedObjectContext environment keyPath.
-        // Add `@Environment(\.managedObjectContext)` in the views that will need the context.
-        let contentView = ContentView().environment(\.managedObjectContext, context)
+            currentRead: [
+                BooksListHomeSection.BookViewData(title: "O Senhor dos Anéis: As duas torres", image: Image("cover1")),
+                BooksListHomeSection.BookViewData(title: "O Hobbit", image: Image("cover2")),
+                BooksListHomeSection.BookViewData(title: "Os testamentos", image: Image("cover3")),
+            ],
+
+            recentComments: [
+                CommentsHomeSection.CommentViewData(author: "Daniel Souza",
+                                                    text: "An suas viderer pro. Vis cu magna altera, ex his vivendo atomorum."),
+                CommentsHomeSection.CommentViewData(author: "Ronald Robertson",
+                                                    text: "Vis cu magna altera. An saa viderer pro. Ex his vivendo atomorum."),
+            ],
+
+            suggestions: [
+                BooksListHomeSection.BookViewData(title: "Minha história", image: Image("cover4")),
+                BooksListHomeSection.BookViewData(title: "Harry Potter e a Pedra Filosofal", image: Image("cover5")),
+                BooksListHomeSection.BookViewData(title: "Extraordinário", image: Image("cover6"))
+            ]
+
+        )
+        
 
         // Use a UIHostingController as window root view controller.
         if let windowScene = scene as? UIWindowScene {
@@ -62,9 +75,6 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         // Called as the scene transitions from the foreground to the background.
         // Use this method to save data, release shared resources, and store enough scene-specific state information
         // to restore the scene back to its current state.
-
-        // Save changes in the application's managed object context when the application transitions to the background.
-        (UIApplication.shared.delegate as? AppDelegate)?.saveContext()
     }
 
 
