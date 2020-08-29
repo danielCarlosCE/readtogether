@@ -16,7 +16,7 @@ struct ReadRepository: ReadRespositoryProtocol {
 
     func listAll(for: AuthenticatedUser, completion: @escaping (Result<[Read], PersistenceError>) -> Void) {
         DispatchQueue(label: "a").asyncAfter(deadline: .now() + 0.5) {
-            completion(.success([Book(title: "Harry Potter"), Book(title: "Game of Thrones"), Book(title: "Narnia")].map { Read(book: $0) }))
+            completion(.success([Domain.Book(title: "Harry Potter"), Domain.Book(title: "Game of Thrones"), Domain.Book(title: "Narnia")].map { Read(book: $0) }))
         }
     }
 }
